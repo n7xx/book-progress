@@ -1,8 +1,8 @@
 {
  "title": "موقع الكتاب",
  "subtitle": "الويب في عصر الوكلاء · طبعة ٢٠٢٧",
- "updated_at": "2026-12-26T02:47:00Z",
- "version": 3,
+ "updated_at": "2026-12-26T02:50:00Z",
+ "version": 4,
  "items": [
   {
    "id": "design",
@@ -239,10 +239,10 @@
    "title": "صفحة مش موجودة",
    "detail": "صفحة الخطأ موجودة؛ فاضل الأيقونة الصغيرة (favicon) اللي بتطلب 404.",
    "priority": "minor",
-   "status": "doing",
-   "progress": 60,
+   "status": "done",
+   "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:47:00Z"
+   "updated_at": "2026-12-26T02:50:00Z"
   },
   {
    "id": "repo",
