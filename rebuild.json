@@ -2,8 +2,8 @@
  "project": "4Agents",
  "title": "إعادة بناء 4Agents",
  "subtitle": "الخطة المعتمدة، بند بند، وبتتحدث لوحدها",
- "version": 15,
- "updated_at": "2026-12-26T10:02:09Z",
+ "version": 16,
+ "updated_at": "2026-12-26T12:50:03Z",
  "generated": "2026-12-26",
  "count": 63,
  "total_days": 159.5,
@@ -163,7 +163,7 @@
     },
     {
      "text": "ربط كل خطوة بأمر التسطيب",
-     "done": false
+     "done": true
     },
     {
      "text": "مراجعة الخطوات بحد تاني",
@@ -171,12 +171,12 @@
     },
     {
      "text": "عرض مختصر «ابدأ في خمس دقايق»",
-     "done": false
+     "done": true
     }
    ],
    "status": "doing",
-   "progress": 40,
-   "updated_at": "2026-12-26T10:02:09Z"
+   "progress": 75,
+   "updated_at": "2026-12-26T12:50:03Z"
   },
   {
    "n": 5,
