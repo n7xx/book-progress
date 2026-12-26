@@ -1,32 +1,248 @@
 {
  "title": "موقع الكتاب",
  "subtitle": "الويب في عصر الوكلاء · طبعة ٢٠٢٧",
- "updated_at": "2026-12-26T02:30:00Z",
- "version": 1,
+ "updated_at": "2026-12-26T02:41:00Z",
+ "version": 2,
  "items": [
-  {"id":"design","title":"نظام التصميم والهوية","detail":"البنفسجي بتاعنا، Tajawal للنص، Azahar للعناوين بالكشيدة، خلفية غامقة، كله على الموبايل الأول.","priority":"critical","status":"done","progress":100,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"shell","title":"هيكل الموقع: الهيدر والسايدبار وشريط التقدم","detail":"هيدر ثابت فيه البحث، سايدبار بالفهرس ونسبة القراءة، شريط تقدم فوق.","priority":"critical","status":"doing","progress":70,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"progress-page","title":"صفحة المتابعة اللايف","detail":"بتسحب بياناتها من ملف على GitHub كل ٧ ثواني، فالتحديث مش محتاج ديبلوي.","priority":"critical","status":"done","progress":100,"added_at":"2026-12-26T02:25:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"cover","title":"صفحة الغلاف","detail":"غلاف الكتاب بعنوانه وطبعته، وزرارين: ابدأ القراءة والفهرس، وأرقام الكتاب.","priority":"critical","status":"doing","progress":60,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"contents","title":"فهرس الـ33 فصل","detail":"كل فصل برقمه وعنوانه ووقت قراءته ونسبة اللي قريته منه.","priority":"critical","status":"doing","progress":50,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"reading","title":"قراءة الفصل: عناوين وفقرات وقوائم","detail":"صفحة قراءة بعرض مريح للموبايل، وعناوين بالكشيدة، وقوائم بعلامات بنفسجية.","priority":"critical","status":"doing","progress":80,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"tables","title":"الجداول على شاشة ٣٩٠ بكسل","detail":"1068 جدول. بيسحبوا أفقي والعمود الأول ثابت، من غير ما يكسر الصفحة.","priority":"critical","status":"doing","progress":70,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"code","title":"بلوكات الكود","detail":"733 بلوك كود باتجاه LTR ومن غير ما يتقطعوا، وزرار نسخ.","priority":"critical","status":"doing","progress":65,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"diagrams","title":"الرسومات والدياجرامات","detail":"205 صندوق و148 سهم و61 ملاحظة. الرسومات دي هي اللي بتعلّم، مش هتترسم كصناديق رمادية.","priority":"critical","status":"doing","progress":35,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"others","title":"باقي عناصر الـ other","detail":"16 كلاس تاني: كابشن الكود، سطور المصادر، خطوات، إحصائيات، مصطلحات، خلاصة الفصل.","priority":"critical","status":"doing","progress":40,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"chapters-2","title":"فصلين حقيقيين للقراءة","detail":"فصل ١ وفصل ٦ كاملين، عشان القواعد تتجرب على جداول وكود ورسومات قبل الـ33.","priority":"critical","status":"doing","progress":75,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"deploy","title":"النشر على Vercel","detail":"ديبلوي واحد بس لما يبقى فيه حاجة تستاهل، عشان الحد اليومي.","priority":"critical","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"chapters-33","title":"الـ33 فصل كلهم","detail":"بعد ما قواعد العرض تتثبت على الفصلين، الباقي بيدخل من غير ما حد يلمس المحتوى بإيده.","priority":"important","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"search","title":"البحث في الكتاب كله","detail":"بحث من غير تشكيل ومن حرفين، بيدور في 10621 بلوك.","priority":"important","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"highlighter","title":"التحديد والملاحظات","detail":"تحدد بأي لون، وتكتب ملاحظة، وكل حاجة محفوظة وترجع لها.","priority":"important","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"glossary","title":"فهرس المصطلحات","detail":"المصطلحات اللي في الفصل 32، عربي وإنجليزي وشرح، وبحث جواها.","priority":"important","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"nav","title":"التنقل بين الفصول على الموبايل","detail":"شريط تحت الإبهام: الفهرس، السابق، التالي.","priority":"important","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"reading-time","title":"وقت القراءة لكل فصل","detail":"محسوب من كلمات الفصل نفسه، 278853 كلمة في الكتاب.","priority":"important","status":"done","progress":100,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"reading-progress","title":"نسبة القراءة","detail":"بتتحفظ في المتصفح، وبتظهر في السايدبار لكل فصل وللكتاب كله.","priority":"important","status":"doing","progress":60,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"images","title":"صور الكتاب","detail":"110 صورة من الفصول، بتتحمل على قد الشاشة.","priority":"important","status":"done","progress":100,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"copy","title":"زرار نسخ الكود","detail":"ضغطة واحدة وينسخ الأمر زي ما هو.","priority":"minor","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"deeplink","title":"لينك مباشر لأي عنوان","detail":"تقدر تبعت لحد لينك على قسم معين جوه الفصل.","priority":"minor","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"font-size","title":"التحكم في حجم الخط","detail":"تكبر وتصغر النص وتفضل زي ما سبتها.","priority":"minor","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"},
-  {"id":"404","title":"صفحة مش موجودة","detail":"لو اللينك غلط، صفحة بسيطة ترجعك للفهرس.","priority":"minor","status":"todo","progress":0,"added_at":"2026-12-26T02:24:00Z","updated_at":"2026-12-26T02:30:00Z"}
+  {
+   "id": "design",
+   "title": "نظام التصميم والهوية",
+   "detail": "البنفسجي بتاعنا، Tajawal للنص، Azahar للعناوين بالكشيدة، خلفية غامقة، كله على الموبايل الأول.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "shell",
+   "title": "هيكل الموقع: الهيدر والسايدبار وشريط التقدم",
+   "detail": "هيدر ثابت فيه البحث، سايدبار بالفهرس ونسبة القراءة، شريط تقدم فوق.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "progress-page",
+   "title": "صفحة المتابعة اللايف",
+   "detail": "بتسحب بياناتها من ملف على GitHub كل ٧ ثواني، فالتحديث مش محتاج ديبلوي.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:25:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "cover",
+   "title": "صفحة الغلاف",
+   "detail": "غلاف الكتاب بعنوانه وطبعته، وزرارين: ابدأ القراءة والفهرس، وأرقام الكتاب.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "contents",
+   "title": "فهرس الـ33 فصل",
+   "detail": "كل فصل برقمه وعنوانه ووقت قراءته ونسبة اللي قريته منه.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "reading",
+   "title": "قراءة الفصل: عناوين وفقرات وقوائم",
+   "detail": "صفحة قراءة بعرض مريح للموبايل، وعناوين بالكشيدة، وقوائم بعلامات بنفسجية.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "tables",
+   "title": "الجداول على شاشة ٣٩٠ بكسل",
+   "detail": "1068 جدول. بيسحبوا أفقي والعمود الأول ثابت، من غير ما يكسر الصفحة.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "code",
+   "title": "بلوكات الكود",
+   "detail": "733 بلوك كود باتجاه LTR ومن غير ما يتقطعوا، وزرار نسخ.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "diagrams",
+   "title": "الرسومات والدياجرامات",
+   "detail": "205 صندوق و148 سهم و61 ملاحظة. الرسومات دي هي اللي بتعلّم، مش هتترسم كصناديق رمادية.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "others",
+   "title": "باقي عناصر الـ other",
+   "detail": "16 كلاس تاني: كابشن الكود، سطور المصادر، خطوات، إحصائيات، مصطلحات، خلاصة الفصل.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "chapters-2",
+   "title": "فصلين حقيقيين للقراءة",
+   "detail": "فصل ١ وفصل ٦ كاملين، عشان القواعد تتجرب على جداول وكود ورسومات قبل الـ33.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "deploy",
+   "title": "النشر على Vercel",
+   "detail": "ديبلوي واحد بس لما يبقى فيه حاجة تستاهل، عشان الحد اليومي.",
+   "priority": "critical",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "chapters-33",
+   "title": "الـ33 فصل كلهم",
+   "detail": "بعد ما قواعد العرض تتثبت على الفصلين، الباقي بيدخل من غير ما حد يلمس المحتوى بإيده.",
+   "priority": "important",
+   "status": "doing",
+   "progress": 6,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "search",
+   "title": "البحث في الكتاب كله",
+   "detail": "بحث من غير تشكيل ومن حرفين، بيدور في 10621 بلوك.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "highlighter",
+   "title": "التحديد والملاحظات",
+   "detail": "تحدد بأي لون، وتكتب ملاحظة، وكل حاجة محفوظة وترجع لها.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "glossary",
+   "title": "فهرس المصطلحات",
+   "detail": "المصطلحات اللي في الفصل 32، عربي وإنجليزي وشرح، وبحث جواها.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "nav",
+   "title": "التنقل بين الفصول على الموبايل",
+   "detail": "شريط تحت الإبهام: الفهرس، السابق، التالي.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "reading-time",
+   "title": "وقت القراءة لكل فصل",
+   "detail": "محسوب من كلمات الفصل نفسه، 278853 كلمة في الكتاب.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "reading-progress",
+   "title": "نسبة القراءة",
+   "detail": "بتتحفظ في المتصفح، وبتظهر في السايدبار لكل فصل وللكتاب كله.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "images",
+   "title": "صور الكتاب",
+   "detail": "110 صورة من الفصول، بتتحمل على قد الشاشة.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "copy",
+   "title": "زرار نسخ الكود",
+   "detail": "ضغطة واحدة وينسخ الأمر زي ما هو.",
+   "priority": "minor",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "deeplink",
+   "title": "لينك مباشر لأي عنوان",
+   "detail": "تقدر تبعت لحد لينك على قسم معين جوه الفصل.",
+   "priority": "minor",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:41:00Z"
+  },
+  {
+   "id": "font-size",
+   "title": "التحكم في حجم الخط",
+   "detail": "تكبر وتصغر النص وتفضل زي ما سبتها.",
+   "priority": "minor",
+   "status": "todo",
+   "progress": 0,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "404",
+   "title": "صفحة مش موجودة",
+   "detail": "لو اللينك غلط، صفحة بسيطة ترجعك للفهرس.",
+   "priority": "minor",
+   "status": "todo",
+   "progress": 0,
+   "added_at": "2026-12-26T02:24:00Z",
+   "updated_at": "2026-12-26T02:30:00Z"
+  }
  ]
 }
