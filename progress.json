@@ -1,8 +1,8 @@
 {
  "title": "موقع الكتاب",
  "subtitle": "الويب في عصر الوكلاء · طبعة ٢٠٢٧",
- "updated_at": "2026-12-26T02:41:00Z",
- "version": 2,
+ "updated_at": "2026-12-26T02:47:00Z",
+ "version": 3,
  "items": [
   {
    "id": "design",
@@ -22,7 +22,7 @@
    "status": "done",
    "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:41:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
   },
   {
    "id": "progress-page",
@@ -112,7 +112,7 @@
    "status": "done",
    "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:41:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
   },
   {
    "id": "deploy",
@@ -172,7 +172,7 @@
    "status": "done",
    "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:41:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
   },
   {
    "id": "reading-time",
@@ -192,7 +192,7 @@
    "status": "done",
    "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:41:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
   },
   {
    "id": "images",
@@ -229,20 +229,30 @@
    "title": "التحكم في حجم الخط",
    "detail": "تكبر وتصغر النص وتفضل زي ما سبتها.",
    "priority": "minor",
-   "status": "todo",
-   "progress": 0,
+   "status": "done",
+   "progress": 100,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:30:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
   },
   {
    "id": "404",
    "title": "صفحة مش موجودة",
-   "detail": "لو اللينك غلط، صفحة بسيطة ترجعك للفهرس.",
+   "detail": "صفحة الخطأ موجودة؛ فاضل الأيقونة الصغيرة (favicon) اللي بتطلب 404.",
    "priority": "minor",
-   "status": "todo",
-   "progress": 0,
+   "status": "doing",
+   "progress": 60,
    "added_at": "2026-12-26T02:24:00Z",
-   "updated_at": "2026-12-26T02:30:00Z"
+   "updated_at": "2026-12-26T02:47:00Z"
+  },
+  {
+   "id": "repo",
+   "title": "كود الموقع على GitHub",
+   "detail": "ريبو خاص n7xx/web-book-site، فيه المحتوى كله فيقدر يبني لوحده.",
+   "priority": "important",
+   "status": "done",
+   "progress": 100,
+   "added_at": "2026-12-26T02:47:00Z",
+   "updated_at": "2026-12-26T02:47:00Z"
   }
  ]
 }
