@@ -199,12 +199,12 @@
     },
     {
      "text": "مراجعة إن البرومبت بيشتغل مع الأداة",
-     "done": false
+     "done": true
     }
    ],
-   "status": "in_progress",
-   "progress": 67,
-   "updated_at": "2026-12-26T15:25:00Z"
+   "status": "done",
+   "progress": 100,
+   "updated_at": "2026-12-26T15:34:00Z"
   },
   {
    "n": 6,
