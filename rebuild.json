@@ -2,8 +2,8 @@
  "project": "4Agents",
  "title": "إعادة بناء 4Agents",
  "subtitle": "الخطة المعتمدة، بند بند، وبتتحدث لوحدها",
- "version": 4,
- "updated_at": "2026-12-26T06:52:02Z",
+ "version": 5,
+ "updated_at": "2026-12-26T07:10:59Z",
  "generated": "2026-12-26",
  "count": 63,
  "total_days": 159.5,
@@ -90,15 +90,15 @@
     },
     {
      "text": "بناء القالب بلغتين",
-     "done": false
+     "done": true
     },
     {
      "text": "ترحيل 475 أداة للسكيما",
-     "done": false
+     "done": true
     },
     {
      "text": "حالة «مش متحقق» وتاريخ آخر تحقق",
-     "done": false
+     "done": true
     },
     {
      "text": "مراجعة 20 صفحة بالعين",
@@ -106,8 +106,8 @@
     }
    ],
    "status": "doing",
-   "progress": 20,
-   "updated_at": "2026-12-26T06:52:02Z"
+   "progress": 80,
+   "updated_at": "2026-12-26T07:10:59Z"
   },
   {
    "n": 3,
