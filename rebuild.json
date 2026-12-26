@@ -2,8 +2,8 @@
  "project": "4Agents",
  "title": "إعادة بناء 4Agents",
  "subtitle": "الخطة المعتمدة، بند بند، وبتتحدث لوحدها",
- "version": 10,
- "updated_at": "2026-12-26T09:15:59Z",
+ "version": 11,
+ "updated_at": "2026-12-26T09:23:24Z",
  "generated": "2026-12-26",
  "count": 63,
  "total_days": 159.5,
@@ -138,8 +138,8 @@
     }
    ],
    "status": "doing",
-   "progress": 55,
-   "updated_at": "2026-12-26T09:15:59Z"
+   "progress": 60,
+   "updated_at": "2026-12-26T09:23:24Z"
   },
   {
    "n": 4,
