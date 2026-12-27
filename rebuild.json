@@ -2,8 +2,8 @@
  "project": "4Agents",
  "title": "إعادة بناء 4Agents",
  "subtitle": "الخطة المعتمدة، بند بند، وبتتحدث لوحدها",
- "version": 22,
- "updated_at": "2026-12-27T19:15:30Z",
+ "version": 23,
+ "updated_at": "2026-12-27T19:15:59Z",
  "generated": "2026-12-26",
  "count": 63,
  "total_days": 159.5,
@@ -464,9 +464,10 @@
      "done": false
     }
    ],
-   "status": "pending",
+   "status": "blocked",
    "progress": 0,
-   "updated_at": "2026-12-26T22:54:21Z"
+   "updated_at": "2026-12-27T19:15:59Z",
+   "blocked_note": "الموقع ستاتيك بالكامل (next export على Vercel: مفيش سيرفر ولا API route ولا داتابيز). الحساب محتاج داتابيز وجلسات ومزوّد إيميل، وده معناه خدمة جديدة باسم ناشئ وتكلفة وقرار اختيار. محتاج قراره: Supabase (auth + Postgres بلينك على الإيميل، طبقة مجانية)، ولا Vercel + Neon، ولا نسخة أولى بالمحفوظات على الجهاز من غير حساب."
   },
   {
    "n": 13,
